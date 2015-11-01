@@ -1,4 +1,5 @@
 # Welcome to the UTMAgileRep wiki!
-![this is jelly fish](C:\Users\Public\Pictures\Sample Pictures\\Jellyfish.jpg)
 
 [www.gcuf.edu.pk](### Government College University)
+
+![mera pyara pakistan](http://www.pakistan.gov.pk/images/Pakistan_day2.jpg)
